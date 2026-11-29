@@ -4,8 +4,8 @@ Reformer - Attention family, decoder-only byte-level language model, standardise
 
 ## Status
 
-- Verification level: **Reviewed**
-- Failure class: Experiment Incomplete: not run yet
+- Verification level: **Runnable**
+- Failure class: Architecture Unsuitable: not a causal language model (later tokens change earlier outputs, leak 4.1e-01)
 
 ## Provenance
 
@@ -20,7 +20,8 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 
 ## Results
 
-- No results yet.
+- Parameters: 17.60 M
+- Causality check: FAIL (largest change of earlier outputs 4.1e-01)
 
 ## Tests
 
