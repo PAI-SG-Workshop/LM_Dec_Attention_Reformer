@@ -22,6 +22,9 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 
 - Parameters: 17.60 M
 - Causality check: FAIL (largest change of earlier outputs 4.1e-01)
+- Overfit check (4 x 256 bytes): 5.716 -> 0.002 nats, pass
+- Peak GPU memory at length 2048 (batch 1): train 485 MB, inference 196 MB
+- Peak GPU memory at length 8192 (batch 1): train 1745 MB, inference 698 MB
 
 ## Tests
 

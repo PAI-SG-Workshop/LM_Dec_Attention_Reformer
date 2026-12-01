@@ -1,0 +1,83 @@
+{
+ "model": "reformer",
+ "repo": "(new) lucidrains/reformer-pytorch",
+ "target_repo": "LM_Dec_Attention_Reformer",
+ "category": "Attention",
+ "upstream": "lucidrains/reformer-pytorch (MIT)",
+ "unified": [
+  "LSH attention, bucket 64, causal; input padded to a multiple of 128"
+ ],
+ "torch": "2.5.1+cu124",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "stage": "scaling",
+ "started": "2026-11-30 07:42:24",
+ "smoke": false,
+ "rows": [
+  {
+   "len": 512,
+   "train": {
+    "peak_mb": 185.9,
+    "ms": 83.1,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 70.4,
+    "ms": 21.4,
+    "dtype": "bf16"
+   }
+  },
+  {
+   "len": 1024,
+   "train": {
+    "peak_mb": 274.7,
+    "ms": 89.7,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 112.3,
+    "ms": 22.9,
+    "dtype": "bf16"
+   }
+  },
+  {
+   "len": 2048,
+   "train": {
+    "peak_mb": 484.7,
+    "ms": 99.8,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 196.0,
+    "ms": 24.0,
+    "dtype": "bf16"
+   }
+  },
+  {
+   "len": 4096,
+   "train": {
+    "peak_mb": 904.8,
+    "ms": 118.8,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 363.5,
+    "ms": 24.8,
+    "dtype": "bf16"
+   }
+  },
+  {
+   "len": 8192,
+   "train": {
+    "peak_mb": 1744.9,
+    "ms": 218.4,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 698.5,
+    "ms": 41.4,
+    "dtype": "bf16"
+   }
+  }
+ ],
+ "seconds": 3.9
+}
